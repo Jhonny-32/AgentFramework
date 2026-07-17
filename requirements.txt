@@ -1,0 +1,4 @@
+agent-framework-core
+anthropic
+playwright
+python-dotenv
